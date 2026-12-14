@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio personal de desarrollo de software."
+    />
+    <title>Andres López | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <canvas id="storm-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="logo" href="#inicio" aria-label="Inicio">
+        <img
+          src="img/Emblema Neón de Analista de Software (1).png"
+          alt="Logo personal"
+          class="brand-logo"
+          onerror="
+            this.style.display = 'none';
+            this.nextElementSibling.style.display = 'inline';
+          "
+        />
+        <span class="logo-fallback">AL<span>.</span></span>
+      </a>
+      <nav class="navigation" id="navigation">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a
+        class="github-top"
+        href="https://github.com/andreslg0521-blip"
+        target="_blank"
+        rel="noreferrer"
+        >GitHub <span>↗</span></a
+      >
+      <button class="menu-button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-orbit orbit-a"></div>
+        <div class="hero-orbit orbit-b"></div>
+        <div class="hero-content">
+          <div class="profile-photo-wrap">
+            <img
+              src="img/imagen andres.jpeg"
+              alt="Andres López"
+              class="profile-photo"
+              onerror="
+                this.style.display = 'none';
+                this.parentElement.classList.add('photo-placeholder');
+              "
+            />
+            <span class="photo-placeholder-text">TU FOTO</span>
+          </div>
+          <p class="overline">
+            <span class="pulse"></span> PORTAFOLIO · DESARROLLADOR DE SOFTWARE
+          </p>
+          <h1>
+            Andres López<br /><span class="name-accent"
+              >Analista de Software</span
+            >
+          </h1>
+          <p class="intro">
+            Transformando ideas en experiencias digitales.<br />Explora algunos
+            de mis proyectos y lo que estoy construyendo.
+          </p>
+          <a class="discover-link" href="#proyectos"
+            >EXPLORAR PROYECTOS <span>↓</span></a
+          >
+        </div>
+        <div class="hero-coordinate" aria-hidden="true">
+          CREATIVIDAD // CÓDIGO // INNOVACIÓN
+        </div>
+        <span class="hero-index">01 / 04</span>
+      </section>
+
+      <section class="projects section" id="proyectos">
+        <div class="section-top">
+          <div>
+            <p class="section-kicker">01 — TRABAJO SELECCIONADO</p>
+            <h2>Mis proyectos<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-description">
+            Una selección de proyectos que he desarrollado y sigo mejorando.
+          </p>
+        </div>
+
+        <!--
+        Tienes 9 espacios listos.
+        Para cada proyecto cambia: nombre, descripción, tecnologías e imagen.
+        Cuando tengas el enlace de GitHub, reemplaza href="#" por la URL del repositorio
+        en los DOS enlaces de la tarjeta.
+      -->
+        <div class="project-grid project-grid-nine">
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-1"
+              href="https://github.com/andreslg0521-blip/Spect-Driven_Development_info/blob/main/Infograf%C3%ADa%20%20Spec-Driven%20Development.pdf"
+              data-project-link
+              aria-label="https://github.com/andreslg0521-blip/Spect-Driven_Development_info"
+            >
+              <span class="project-number">01 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">01</span>
+                <small>Spect-Driven_Development</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>Spect-Driven_Development</h3>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/Spect-Driven_Development_info"
+                data-project-link
+                aria-label="Enlace del proyecto 1"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-2"
+              href="https://andreslg0521-blip.github.io/first_wesite/"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 2"
+            >
+              <span class="project-number">02 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">02</span>
+                <small>My First Website</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>My First Website</h3>
+                <p>Este es mi primer sitio web desarrollado con HTML y CSS.</p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/myfirtswebside"
+                data-project-link
+                aria-label="Enlace del proyecto 2"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-3"
+              href="https://andreslg0521-blip.github.io/myfirtswebside/"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 3"
+            >
+              <span class="project-number">03 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">03</span>
+                <small>My Second Website</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>My Second Website</h3>
+                <p>
+                  Este es mi segundo sitio web desarrollado con HTML y CSS de
+                  forma autónoma.
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/myfirtswebside"
+                data-project-link
+                aria-label="Enlace del proyecto 3"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-1"
+              href="https://andreslg0521-blip.github.io/evidencia_webside/"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 4"
+            >
+              <span class="project-number">04 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">04</span>
+                <small>My Third Website</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>Evidencia Website</h3>
+                <p>
+                  Este es el sitio web de evidencia desarrollado con HTML y CSS.
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/evidencia_webside"
+                data-project-link
+                aria-label="Enlace del proyecto 4"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-2"
+              href="https://github.com/andreslg0521-blip/FIGMA_tutorial/blob/main/producto%20multimediaCARTEL.png"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 5"
+            >
+              <span class="project-number">05 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">05</span>
+                <small>Producto Multimedia</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>story board</h3>
+                <p>mi primer story board en Figma</p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/FIGMA_tutorial"
+                data-project-link
+                aria-label="Enlace del proyecto 5"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-3"
+              href="https://andreslg0521-blip.github.io/pseudo_/index.html"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 6"
+            >
+              <span class="project-number">06 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">06</span>
+                <small>pseudos</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>pseudos</h3>
+                <p>
+                  sitio web responsive que muestra ejemplos interactivos de
+                  pseudoclases y pseudoelementos CSS, hecho con HTML, CSS y
+                  Bootstrap.
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/pseudo_"
+                data-project-link
+                aria-label="Enlace del proyecto 6"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-1"
+              href="https://github.com/andreslg0521-blip/figma-pseudo/blob/main/WIREFRAME%20PSEUDOELEMENTOS.png"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 7"
+            >
+              <span class="project-number">07 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">07</span>
+                <small>figma-pseudo</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>WIREFRAME-PSEUDOELEMENTOS</h3>
+                <p>
+                  wireframes responsive con header, tarjetas y footer, adaptados
+                  a tres tamaños: escritorio (3 columnas), tablet (2 columnas) y
+                  móvil (1 columna).
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/figma-pseudo"
+                data-project-link
+                aria-label="Enlace del proyecto 7"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-2"
+              href="https://andreslg0521-blip.github.io/Animacion_CSS/"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 8"
+            >
+              <span class="project-number">08 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">08</span>
+                <small>animaciones</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>animaciones CSS</h3>
+                <p>
+                  proyecto de práctica con HTML y CSS que explora transiciones,
+                  transformaciones y animaciones con @keyframes para dar
+                  movimiento e interactividad a los elementos de una página..
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/Animacion_CSS/tree/main"
+                data-project-link
+                aria-label="Enlace del proyecto 8"
+                >↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              class="project-image project-placeholder project-tone-3"
+              href="https://andreslg0521-blip.github.io/CSS--facil/"
+              data-project-link
+              aria-label="Agregar enlace del proyecto 9"
+            >
+              <span class="project-number">09 / 09</span>
+              <div class="project-art">
+                <span class="placeholder-symbol">09</span>
+                <small>CSS-facil con rama</small>
+              </div>
+              <span class="image-cta">↗</span>
+            </a>
+            <div class="project-details">
+              <div>
+                <h3>CSS-facil</h3>
+                <p>
+                  proyecto de práctica de CSS con HTML y Bootstrap 5, versionado
+                  con Git y GitHub y organizado en ramas: main como base y ramas
+                  separadas para trabajar temas como pseudoclases y
+                  pseudoelementos.
+                </p>
+              </div>
+              <a
+                class="arrow-link"
+                href="https://github.com/andreslg0521-blip/CSS--facil"
+                data-project-link
+                aria-label="Enlace del proyecto 9"
+                >↗</a
+              >
+            </div>
+          </article>
+        </div>
+        <a
+          class="all-projects"
+          href="https://github.com/andreslg0521-blip?tab=repositories"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <span class="github-icon">⌘</span
+          ><span
+            ><b>Explorar todos mis repositorios</b
+            ><small>Visita mi perfil completo en GitHub</small></span
+          ><span class="all-arrow">↗</span>
+        </a>
+<section class="figma-section">
+
+  <p class="figma-label">DESARROLLO WEB</p>
+
+  <h2>FASES DE CREACIÓN DEL FRONTEND</h2>
+  <div class="figma-resources">
+
+    <!-- BOCETO -->
+    <a href="https://github.com/andreslg0521-blip/boceto/blob/main/117317.jpg" target="_blank" class="resource-item">
+      <span class="resource-number">01</span>
+      <div>
+        <h3>Boceto inicial</h3>
+        <p>Primeras ideas y estructura visual del proyecto.</p>
+      </div>
+      <span class="resource-arrow">↗</span>
+    </a>
+
+    <!-- INVESTIGACIÓN -->
+    <a href="https://github.com/andreslg0521-blip/Investigacion_portafolio/blob/main/Portafolio%20de%20investigacion.pdf" target="_blank" class="resource-item">
+      <span class="resource-number">02</span>
+      <div>
+        <h3>Investigación</h3>
+        <p>Documento PDF con el proceso de investigación.</p>
+      </div>
+      <span class="resource-arrow">↗</span>
+    </a>
+
+    <!-- FIGMA -->
+    <a href="http://figma.com/design/xntm8cOiYMNZZb54ozVVNl/Portafolio-andres-lopez?node-id=5-2&p=f&t=61HyfzgdH7ObYyGL-0"
+       target="_blank" rel="noopener noreferrer" class="resource-item">
+      <span class="resource-number">03</span>
+      <div>
+        <h3>Diseño en Figma</h3>
+        <p>Diseño de interfaces y organización visual.</p>
+      </div>
+      <span class="resource-arrow">↗</span>
+    </a>
+
+    <!-- PROTOTIPO FINAL -->
+    <a href="https://github.com/andreslg0521-blip/boceto/blob/main/Portafolio%20futurista%20en%20ne%C3%B3n%20azul%20y%20verde.png" target="_blank" class="resource-item">
+      <span class="resource-number">04</span>
+      <div>
+        <h3>Prototipo final</h3>
+        <p>Resultado final del diseño y la propuesta visual.</p>
+      </div>
+      <span class="resource-arrow">↗</span>
+    </a>
+
+  </div>
+
+</section>
+
+      <section class="about section" id="sobre-mi">
+        <div class="about-title">
+          <p class="section-kicker">02 — DETRÁS DEL CÓDIGO</p>
+          <h2>Un poco<br />sobre mí<span class="accent-dot"></span></h2>
+        </div>
+        <div class="about-text">
+          <p class="about-lead">
+            Soy estudiante de Análisis y Desarrollo de Software, con interés en
+            crear soluciones digitales útiles y bien construidas.
+          </p>
+          <p>
+            Me gusta aprender nuevas tecnologías, resolver problemas y convertir
+            ideas en proyectos funcionales. Este portafolio reúne parte de mi
+            proceso y mi trabajo.
+          </p>
+          <div class="tech-list">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>Bases de datos</span><span>Git</span><span>GitHub</span
+            ><span>MySQL</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contacto">
+        <p class="section-kicker">03 — CONECTEMOS</p>
+        <h2>Mis redes sociales<br /><span>Hablemos.</span></h2>
+        <a class="contact-email" href="mailto:andreslg0521@gmail.com"
+          >andreslg0521@gmail.com <span>↗</span></a
+        >
+        <div class="socials">
+          <a
+            href="https://www.instagram.com/andr.esl1805"
+            target="_blank"
+            rel="noreferrer"
+            >Instagram ↗</a
+          >
+          <a
+            href="https://www.tiktok.com/@andreslxd?_r=1"
+            target="_blank"
+            rel="noreferrer"
+            >TikTok ↗</a
+          >
+          <a href="https://wa.me/3132153840" target="_blank" rel="noreferrer"
+            >WhatsApp ↗</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="logo" href="#inicio"
+        ><img
+          src="img/Emblema Neón de Analista de Software (1).png"
+          alt="Logo personal"
+          class="brand-logo"
+          onerror="
+            this.style.display = 'none';
+            this.nextElementSibling.style.display = 'inline';
+          "
+        /><span class="logo-fallback">TN<span>.</span></span></a
+      >
+      <p>HECHO CON CURIOSIDAD Y CÓDIGO.</p>
+      <span>© <span id="year"></span> Andres López</span>
+    </footer>
+    <button class="to-top" aria-label="Volver arriba">↑</button>
+  </body>
+</html>

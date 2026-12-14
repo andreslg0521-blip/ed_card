@@ -1,0 +1,15 @@
+IMÁGENES DEL PORTAFOLIO
+
+FOTO Y LOGO:
+- Foto personal: assets/img/foto-perfil.jpg
+- Logo: assets/img/logo.png
+
+NUEVE PROYECTOS:
+- En index.html busca <div class="project-grid project-grid-nine">.
+- Ya hay nueve tarjetas preparadas.
+- En cada tarjeta cambia "Nombre del proyecto", la descripción y las tecnologías.
+- Reemplaza href="#" por la URL completa de tu repositorio GitHub en los dos enlaces de cada tarjeta.
+- Para una captura de pantalla, guarda la imagen en assets/img/ y luego la conectamos a la tarjeta.
+
+No elimines css/styles.css ni js/main.js: ahí están los estilos y efectos interactivos.
+Los relámpagos y partículas están hechos con JavaScript y canvas; no requieren descargar imágenes.
