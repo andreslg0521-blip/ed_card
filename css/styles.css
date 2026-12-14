@@ -997,6 +997,7 @@ body.cursor-active .cursor-glow {
   }
 }
 
+<<<<<<< HEAD
 
 /* TARJETA PRINCIPAL FIGMA */
 
@@ -1004,20 +1005,30 @@ body.cursor-active .cursor-glow {
   width: min(1050px, calc(100% - 56px));
   margin: 50px auto 90px;
   padding: 45px 38px;
+=======
+.figma-section {
+  width: min(1050px, calc(100% - 56px));
+  margin: 50px auto 90px;
+  padding: 45px 30px;
+>>>>>>> d5d72b0c12b2f592f6e2fae6ce445bb0d9724b45
   text-align: center;
   background: linear-gradient(120deg, #0c1222, #15152e);
   border: 1px solid rgba(117, 216, 255, .25);
   border-radius: 8px;
 }
 
+<<<<<<< HEAD
 /* ETIQUETA */
 
+=======
+>>>>>>> d5d72b0c12b2f592f6e2fae6ce445bb0d9724b45
 .figma-label {
   color: #75d8ff;
   font: 9px "DM Mono", monospace;
   letter-spacing: 2px;
 }
 
+<<<<<<< HEAD
 /* TITULO */
 
 .figma-section h2 {
@@ -1124,3 +1135,29 @@ body.cursor-active .cursor-glow {
     font-size: 10px;
   }
 }
+=======
+.figma-section h2 {
+  margin: 15px 0 25px;
+  font-size: 38px;
+}
+
+.figma-section h2 span {
+  color: #75d8ff;
+}
+
+.figma-button {
+  display: inline-block;
+  padding: 13px 25px;
+  border: 1px solid #75d8ff;
+  border-radius: 4px;
+  font: 11px "DM Mono", monospace;
+  transition: .3s;
+}
+
+.figma-button:hover {
+  background: #75d8ff;
+  color: #070912;
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px #75d8ff55;
+}
+>>>>>>> d5d72b0c12b2f592f6e2fae6ce445bb0d9724b45
