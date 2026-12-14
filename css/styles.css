@@ -997,15 +997,19 @@ body.cursor-active .cursor-glow {
   }
 }
 
+/* TARJETA PRINCIPAL FIGMA */
+
 .figma-section {
   width: min(1050px, calc(100% - 56px));
   margin: 50px auto 90px;
-  padding: 45px 30px;
+  padding: 45px 38px;
   text-align: center;
   background: linear-gradient(120deg, #0c1222, #15152e);
   border: 1px solid rgba(117, 216, 255, .25);
   border-radius: 8px;
 }
+
+/* ETIQUETA */
 
 .figma-label {
   color: #75d8ff;
@@ -1013,27 +1017,109 @@ body.cursor-active .cursor-glow {
   letter-spacing: 2px;
 }
 
+/* TITULO */
+
 .figma-section h2 {
-  margin: 15px 0 25px;
-  font-size: 38px;
+  margin: 15px 0;
+  font-size: 32px;
+  color: #fff;
 }
 
-.figma-section h2 span {
-  color: #75d8ff;
+.figma-description {
+  color: #a5adbd;
+  font-size: 13px;
+  margin-bottom: 35px;
 }
 
-.figma-button {
-  display: inline-block;
-  padding: 13px 25px;
-  border: 1px solid #75d8ff;
-  border-radius: 4px;
-  font: 11px "DM Mono", monospace;
+/* CONTENEDOR DE LAS FASES */
+
+.figma-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 750px;
+  margin: auto;
+}
+
+/* TARJETAS INTERNAS */
+
+.resource-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  text-align: left;
+  border: 1px solid rgba(117, 216, 255, .20);
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  background: rgba(255, 255, 255, .015);
   transition: .3s;
 }
 
-.figma-button:hover {
-  background: #75d8ff;
-  color: #070912;
-  transform: translateY(-4px);
-  box-shadow: 0 0 20px #75d8ff55;
+/* NUMERACIÓN */
+
+.resource-number {
+  color: #75d8ff;
+  font: 13px "DM Mono", monospace;
+}
+
+/* TEXTOS */
+
+.resource-item h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.resource-item p {
+  color: #929bad;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* FLECHA */
+
+.resource-arrow {
+  margin-left: auto;
+  color: #75d8ff;
+  font-size: 20px;
+  transition: .3s;
+}
+
+/* ANIMACIÓN */
+
+.resource-item:hover {
+  border-color: #75d8ff;
+  background: rgba(117, 216, 255, .07);
+  transform: translateX(5px);
+}
+
+.resource-item:hover .resource-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .figma-section {
+    width: calc(100% - 30px);
+    padding: 35px 18px;
+  }
+
+  .figma-section h2 {
+    font-size: 23px;
+  }
+
+  .resource-item {
+    padding: 15px 12px;
+    gap: 12px;
+  }
+
+  .resource-item h3 {
+    font-size: 13px;
+  }
+
+  .resource-item p {
+    font-size: 10px;
+  }
 }
